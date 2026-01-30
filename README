@@ -1,0 +1,13 @@
+Hi, this is Nick's Demo to the OpenPoke Agent Overload Problem: https://www.shloked.com/writing/openpoke 
+
+Full discloser: 
+
+GenAI was used in creating this project. It was used entirely in agent_embeddings.py and sample_agents_db.py to generate sample data
+
+Search Functionality was idealized by me, and how to programmatically execute it as well (so the helper functions and such). 
+
+To save time in writing code, I used GenAI to assist me and then went through everything and rewrote segments to match exactly how I wanted it to be built out.
+
+Test file similarly was also generated with AI but went over it and confirmed its workings.
+
+This code only works for **Search**. It does not initialize agents and automatically embed them and update all corresponding data structures. It's assumed that is handled elsewhere and already working.
